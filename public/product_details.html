@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تفاصيل المنتج - Sutra Stores</title>
+    <link rel="icon" href="favicon.jpg" type="image/jpeg">
+ 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+ 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="product_details.css">
+</head>
+
+<body>
+
+ 
+    <header>
+        <div class="header-left">
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search...">
+                <i class="fas fa-search" id="search-btn"></i>
+            </div>
+            <a href="cart.html" style="position: relative; color: white; margin-left: 10px;">
+                <i class="fas fa-shopping-bag"></i>
+                <span id="cart-count"
+                    style="position: absolute; top: -5px; right: -5px; background: red; color: white; font-size: 10px; border-radius: 50%; padding: 2px 5px;">0</span>
+            </a>
+            <a href="login.html" style="color: white; margin-left: 10px;"><i class="fas fa-user"></i></a>
+        </div>
+        <div class="logo">
+            <a href="index.html"
+                style="color: #CF0A0A; font-size: 2rem; font-weight: bold; text-decoration: none;">DRAGON</a>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="shirts.html">قميص</a></li>
+                <li><a href="pants.html">بنطلون</a></li>
+                <li><a href="hoodies.html">الهودي</a></li>
+                <li><a href="accessories.html">اكسسوارات</a></li>
+                <li><a href="orders.html" style="color: gold;">طلباتي</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="product-container">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=600&q=80"
+                    alt="Linen Summer Shirt">
+            </div>
+
+            <div class="product-details">
+                <h1>Linen Summer Shirt</h1>
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                </div>
+                <p class="price">320 EGP</p>
+                <p class="desc">A high-quality linen shirt perfect for summer. Breathable fabric and classic fit.
+                </p>
+
+                <p id="stock-message" style="font-weight: bold; margin-bottom: 10px;"></p>
+                <div class="actions">
+                    <input type="number" value="1" min="1">
+                    <button class="add-cart-btn"
+                        style="background-color: #CF0A0A !important; color: #FFFFFF !important; width: 100%; border: none; padding: 15px; font-weight: bold; border-radius: 5px; cursor: pointer;">ADD
+                        TO CART</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+ 
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3
+                    style="color: #CF0A0A; font-size: 24px; margin-bottom: 10px; font-weight: bold; text-transform: uppercase;">
+                    MEN'S FASHION
+                </h3>
+                <p style="color: #cccccc; font-size: 14px; margin-top: 5px;">
+                    Premium quality & Best prices & Fast delivery
+                </p>
+            </div>
+
+            <div class="footer-col">
+                <h4 style="color: white; margin-bottom: 15px;">روابط هامة</h4>
+                <ul style="list-style: none; padding: 0;">
+                    <li><a href="index.html" style="text-decoration: none; color: #bbb;">الرئيسية</a></li>
+                    <li><a href="orders.html" style="text-decoration: none; color: #bbb;">تتبع طلبك</a></li>
+                    <li><a href="#" style="text-decoration: none; color: #bbb;">سياسة الاسترجاع</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 style="color: white; margin-bottom: 15px;">تواصل معنا</h4>
+                <div class="social-icons" style="margin-bottom: 10px;">
+                    <i class="fab fa-facebook" style="color: #CF0A0A; margin: 0 10px; font-size: 20px;"></i>
+                    <i class="fab fa-instagram" style="color: #CF0A0A; margin: 0 10px; font-size: 20px;"></i>
+                    <i class="fab fa-whatsapp" style="color: #CF0A0A; margin: 0 10px; font-size: 20px;"></i>
+                </div>
+                <p style="font-weight: bold; font-size: 16px; color: white;">
+                    <i class="fas fa-phone-alt" style="color: #CF0A0A;"></i> 01097580203
+                </p>
+            </div>
+        </div>
+
+        <div
+            style="border-top: 1px solid #333; margin-top: 30px; padding-top: 20px; text-align: center; font-size: 14px; color: #777;">
+            &copy; 2025 DRAGON Stores. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

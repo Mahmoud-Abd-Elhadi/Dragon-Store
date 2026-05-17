@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dragon Stores</title>
+    <link rel="icon" href="favicon.jpg" type="image/jpeg">
+ 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+ 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+ 
+    <header>
+        <div class="header-left">
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search...">
+                <i class="fas fa-search" id="search-btn"></i>
+            </div>
+            <a href="cart.html" style="position: relative; color: white; margin-left: 10px;">
+                <i class="fas fa-shopping-bag"></i>
+                <span id="cart-count"
+                    style="position: absolute; top: -5px; right: -5px; background: red; color: white; font-size: 10px; border-radius: 50%; padding: 2px 5px;">0</span>
+            </a>
+            <a href="login.html" style="color: white; margin-left: 10px;"><i class="fas fa-user"></i></a>
+        </div>
+        <div class="logo">
+            <a href="index.html"
+                style="color: #CF0A0A; font-size: 2rem; font-weight: bold; text-decoration: none;">DRAGON</a>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="shirts.html">قميص</a></li>
+                <li><a href="pants.html">بنطلون</a></li>
+                <li><a href="hoodies.html">الهودي</a></li>
+                <li><a href="accessories.html">اكسسوارات</a></li>
+                <li><a href="orders.html" style="color: gold;">طلباتي</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="login-wrapper">
+        <div class="login-card">
+            <form class="auth-form">
+                <h2>إنشاء حساب جديد</h2>
+                <div class="form-group">
+                    <label for="username" style="display: block; text-align: right; margin-bottom: 5px;">اسم
+                        المستخدم</label>
+                    <input type="text" id="username" placeholder="اسم المستخدم" required
+                        style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 5px;">
+                </div>
+                <div class="form-group">
+                    <label for="email" style="display: block; text-align: right; margin-bottom: 5px;">البريد
+                        الإلكتروني</label>
+                    <input type="email" id="email" placeholder="أدخل بريدك الإلكتروني" required
+                        style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 5px;">
+                </div>
+                <div class="form-group">
+                    <label for="reg-address" style="display: block; text-align: right; margin-bottom: 5px;">العنوان
+                        بالتفصيل</label>
+                    <input type="text" id="reg-address" placeholder="العنوان بالتفصيل" required
+                        style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 5px;">
+                </div>
+                <div class="form-group">
+                    <label for="reg-phone" style="display: block; text-align: right; margin-bottom: 5px;">رقم
+                        الموبايل</label>
+                    <input type="tel" id="reg-phone" placeholder="رقم الموبايل" required
+                        style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 5px;">
+                </div>
+                <div class="form-group">
+                    <label for="password" style="display: block; text-align: right; margin-bottom: 5px;">كلمة
+                        المرور</label>
+                    <input type="password" id="password" placeholder="أدخل كلمة المرور" required
+                        style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 5px;">
+                </div>
+                <button type="submit" class="cta-btn auth-btn"
+                    style="width: 100%; padding: 10px; background: #0b1120; color: white; border: none; border-radius: 5px; cursor: pointer;">تسجيل
+                    حساب</button>
+
+                <div style="margin: 20px 0; text-align: center; position: relative;">
+                    <span
+                        style="background: white; padding: 0 10px; color: #777; position: relative; z-index: 1;">أو</span>
+                    <div style="border-bottom: 1px solid #ddd; position: absolute; top: 50%; width: 100%; z-index: 0;">
+                    </div>
+                </div>
+
+                <div class="social-login-wrapper">
+                    <button type="button" class="social-btn google-btn">
+                        <i class="fab fa-google"></i> تسجيل الدخول بـ Google
+                    </button>
+                    <button type="button" class="social-btn facebook-btn">
+                        <i class="fab fa-facebook-f"></i> تسجيل الدخول بـ Facebook
+                    </button>
+                </div>
+
+                <p class="auth-link" style="margin-top: 15px;">لديك حساب بالفعل؟ <a href="login.html"
+                        style="color: #0b1120; font-weight: bold;">تسجيل الدخول</a></p>
+            </form>
+        </div>
+    </main>
+
+ 
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3
+                    style="color: #CF0A0A; font-size: 24px; margin-bottom: 10px; font-weight: bold; text-transform: uppercase;">
+                    MEN'S FASHION
+                </h3>
+                <p style="color: #cccccc; font-size: 14px; margin-top: 5px;">
+                    Premium quality & Best prices & Fast delivery
+                </p>
+            </div>
+
+            <div class="footer-col">
+                <h4 style="color: white; margin-bottom: 15px;">روابط هامة</h4>
+                <ul style="list-style: none; padding: 0;">
+                    <li><a href="index.html" style="text-decoration: none; color: #bbb;">الرئيسية</a></li>
+                    <li><a href="orders.html" style="text-decoration: none; color: #bbb;">تتبع طلبك</a></li>
+                    <li><a href="#" style="text-decoration: none; color: #bbb;">سياسة الاسترجاع</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 style="color: white; margin-bottom: 15px;">تواصل معنا</h4>
+                <div class="social-icons" style="margin-bottom: 10px;">
+                    <i class="fab fa-facebook" style="color: #CF0A0A; margin: 0 10px; font-size: 20px;"></i>
+                    <i class="fab fa-instagram" style="color: #CF0A0A; margin: 0 10px; font-size: 20px;"></i>
+                    <i class="fab fa-whatsapp" style="color: #CF0A0A; margin: 0 10px; font-size: 20px;"></i>
+                </div>
+                <p style="font-weight: bold; font-size: 16px; color: white;">
+                    <i class="fas fa-phone-alt" style="color: #CF0A0A;"></i> 01097580203
+                </p>
+            </div>
+        </div>
+
+        <div
+            style="border-top: 1px solid #333; margin-top: 30px; padding-top: 20px; text-align: center; font-size: 14px; color: #777;">
+            &copy; 2025 DRAGON Stores. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dragon Stores</title>
+    <link rel="icon" href="favicon.jpg" type="image/jpeg">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+     
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+ 
+    <header>
+        <div class="header-left">
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search...">
+                <i class="fas fa-search" id="search-btn"></i>
+            </div>
+            <a href="cart.html" style="position: relative; color: white; margin-left: 10px;">
+                <i class="fas fa-shopping-bag"></i>
+                <span id="cart-count"
+                    style="position: absolute; top: -5px; right: -5px; background: red; color: white; font-size: 10px; border-radius: 50%; padding: 2px 5px;">0</span>
+            </a>
+            <a href="login.html" style="color: white; margin-left: 10px;"><i class="fas fa-user"></i></a>
+        </div>
+        <div class="logo">
+            <a href="index.html"
+                style="color: #CF0A0A; font-size: 2rem; font-weight: bold; text-decoration: none;">DRAGON</a>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="shirts.html">قميص</a></li>
+                <li><a href="pants.html">بنطلون</a></li>
+                <li><a href="hoodies.html">الهودي</a></li>
+                <li><a href="accessories.html">اكسسوارات</a></li>
+                <li><a href="orders.html" style="color: gold;">طلباتي</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="login-wrapper">
+        <div class="login-card">
+            <form class="auth-form">
+                <h2>الدفع بالبطاقة الائتمانية</h2>
+
+                <div
+                    style="text-align: center; margin-bottom: 20px; font-weight: bold; font-size: 1.1rem; color: #0b1120;">
+                    <span id="payment-total">المبلغ المطلوب: 0 ج.م</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="card-number" style="display: block; text-align: right; margin-bottom: 5px;">رقم
+                        البطاقة</label>
+                    <input type="text" id="card-number" placeholder="0000 0000 0000 0000" maxlength="19" required
+                        style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 5px;">
+                </div>
+
+                <div style="display: flex; gap: 15px;">
+                    <div class="form-group" style="flex: 1;">
+                        <label for="expiry-date" style="display: block; text-align: right; margin-bottom: 5px;">تاريخ
+                            الانتهاء</label>
+                        <input type="text" id="expiry-date" placeholder="MM/YY" maxlength="5" required
+                            style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 5px;">
+                    </div>
+                    <div class="form-group" style="flex: 1;">
+                        <label for="cvv" style="display: block; text-align: right; margin-bottom: 5px;">CVV</label>
+                        <input type="text" id="cvv" placeholder="123" maxlength="3" required
+                            style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 5px;">
+                    </div>
+                </div>
+
+                <div style="margin-top: 15px;">
+                    <label style="display: block; margin-bottom: 5px;">الرقم السري (PIN)</label>
+                    <input type="password" placeholder="****" maxlength="4" required
+                        style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 5px;">
+                </div>
+
+                <button type="submit" class="cta-btn auth-btn"
+                    style="width: 100%; padding: 10px; background: #0b1120; color: white; border: none; border-radius: 5px; cursor: pointer;">إتمام
+                    الدفع</button>
+            </form>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3
+                    style="color: #CF0A0A; font-size: 24px; margin-bottom: 10px; font-weight: bold; text-transform: uppercase;">
+                    MEN'S FASHION
+                </h3>
+                <p style="color: #cccccc; font-size: 14px; margin-top: 5px;">
+                    Premium quality & Best prices & Fast delivery
+                </p>
+            </div>
+
+            <div class="footer-col">
+                <h4 style="color: white; margin-bottom: 15px;">روابط هامة</h4>
+                <ul style="list-style: none; padding: 0;">
+                    <li><a href="index.html" style="text-decoration: none; color: #bbb;">الرئيسية</a></li>
+                    <li><a href="orders.html" style="text-decoration: none; color: #bbb;">تتبع طلبك</a></li>
+                    <li><a href="#" style="text-decoration: none; color: #bbb;">سياسة الاسترجاع</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 style="color: white; margin-bottom: 15px;">تواصل معنا</h4>
+                <div class="social-icons" style="margin-bottom: 10px;">
+                    <i class="fab fa-facebook" style="color: #CF0A0A; margin: 0 10px; font-size: 20px;"></i>
+                    <i class="fab fa-instagram" style="color: #CF0A0A; margin: 0 10px; font-size: 20px;"></i>
+                    <i class="fab fa-whatsapp" style="color: #CF0A0A; margin: 0 10px; font-size: 20px;"></i>
+                </div>
+                <p style="font-weight: bold; font-size: 16px; color: white;">
+                    <i class="fas fa-phone-alt" style="color: #CF0A0A;"></i> 01097580203
+                </p>
+            </div>
+        </div>
+
+        <div
+            style="border-top: 1px solid #333; margin-top: 30px; padding-top: 20px; text-align: center; font-size: 14px; color: #777;">
+            &copy; 2025 DRAGON Stores. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script>
+        // 1. Display Total Amount on Load
+        document.addEventListener('DOMContentLoaded', () => {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const total = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+            document.getElementById('payment-total').innerText = `المبلغ المطلوب: ${total} ج.م`;
+        });
+
+        // 2. Handle Payment Submission
+        document.querySelector('form').addEventListener('submit', function (e) {
+            e.preventDefault(); // Stop reload
+
+            // 1. Get Cart Data
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            if (cart.length === 0) {
+                alert("السلة فارغة!");
+                window.location.href = 'index.html';
+                return;
+            }
+
+            const total = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+
+            // 2. Create Order Object
+            const newOrder = {
+                id: '#ORD-' + Math.floor(Math.random() * 1000000),
+                date: new Date().toLocaleDateString('en-CA'),
+                total: total,
+                status: 'تم الدفع',
+                items: cart,
+                customer: { payment: 'Credit Card' }
+            };
+
+            // 3. Save to History
+            const orders = JSON.parse(localStorage.getItem('orders')) || [];
+            orders.push(newOrder);
+            localStorage.setItem('orders', JSON.stringify(orders));
+
+            // 4. Clear Cart & Redirect
+            alert("تمت عملية الدفع بنجاح!");
+            localStorage.removeItem('cart');
+            window.location.href = 'orders.html';
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+
+</html>
